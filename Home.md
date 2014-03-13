@@ -1,1 +1,1 @@
-Welcome to the Wire3D wiki!
+Wire3D wiki can be found [here](https://code.google.com/p/wire3d/wiki/SideNav)
