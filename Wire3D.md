@@ -1,1 +1,0 @@
-Wire3D Wiki can be found [here](https://code.google.com/p/wire3d/wiki/SideNav)
