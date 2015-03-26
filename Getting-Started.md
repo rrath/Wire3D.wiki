@@ -1,4 +1,4 @@
-How to setup your system to use Wire3D.
+######How to setup your system to use Wire3D.
 
 You can build Wire3D for the following target platforms:
 
