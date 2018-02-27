@@ -1,4 +1,4 @@
-######Exporting data from Unity3D to Wire
+### Exporting data from Unity3D to Wire
 
 Copy the Unity3DExporter.cs file from the Tools directory to the Assets/Editor directory of your Unity3D project. In Unity3D a Wire3D menu will appear containing the menu item Exporter. Selecting the item will open a dedicated editor window. Enter a destination directory for the exported data and click 'Export'.
 
@@ -6,28 +6,28 @@ Note that only a small subset of Unity3D is exported. Don't expect to export any
 
 The following data is handled by the exporter:
 
-####Game Object
+#### Game Object
   * Name
   * Static
   * Layer
 	
-####Components
-#####Transform
+#### Components
+##### Transform
   * Position
   * Rotation
   * Scale
   * Hierarchy of child transforms
 
-#####Mesh Renderer
+##### Mesh Renderer
   * Enabled
   * Materials
   * Lightmap index
   * Submesh index (via reflection)
 
-#####Mesh Filter
+##### Mesh Filter
   * Mesh
   
-#####Light
+##### Light
   * Enabled
   * Type (point/directional/spot)
   * Range
@@ -36,7 +36,7 @@ The following data is handled by the exporter:
   * Culling mask
   * Lightmapping (Baked only light will not be exported)
   
-#####Camera
+##### Camera
   * Enabled
   * Clear Flags
   * Background
@@ -48,16 +48,16 @@ The following data is handled by the exporter:
   * Viewport rect
   * Depth
   
-#####Skybox
+##### Skybox
   * Material
   
-#####Rigid Body
+##### Rigid Body
   * Mass
   * Is Kinematic
   * Drag (Bullet Physics value, does not correspond to Unity's PhysX)
   * Angular Drag (Bullet Physics value, does not correspond to Unity's PhysX)
   
-#####Character controller
+##### Character controller
   * Enabled
   * Slope Limit
   * Step Offset
@@ -65,30 +65,30 @@ The following data is handled by the exporter:
   * Radius
   * Height
   
-#####Box collider
+##### Box collider
   * Enabled
   * Center
   * Size
   
-#####Sphere collider
+##### Sphere collider
   * Enabled
   * Center
   * Radius
   
-#####Capsule collider
+##### Capsule collider
   * Enabled
   * Center
   * Radius
   * Height
   * Direction
   
-#####Mesh collider
+##### Mesh collider
   * Enabled
   * Mesh
   * Convex
 	
-####Assets
-#####Mesh
+#### Assets
+##### Mesh
   * Positions
   * Normals
   * Uv
@@ -97,11 +97,11 @@ The following data is handled by the exporter:
   * Triangles
   * List of submeshes
   
-#####Material
+##### Material
   * Texture/Lightmap
   * Main color (if available)
   
-#####Texture
+##### Texture
   * Wrap mode
   * Filter mode
   * Aniso level
@@ -109,11 +109,11 @@ The following data is handled by the exporter:
   * Format (all formats are converted to RGB(A) during export)
   * Generate mipmaps
 
-####Settings
-#####Physics
+#### Settings
+##### Physics
   * Gravity
   
-#####Render
+##### Render
   * Skybox
     * Tint color
   * Fog
