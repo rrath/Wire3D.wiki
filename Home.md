@@ -1,6 +1,6 @@
 ![Wire3D Logo](https://github.com/rrath/Wire3D/wiki/logo.png)
 
-**Table of contents**
+##Table of contents
 
   * [Getting Started](https://github.com/rrath/Wire3D/wiki/Getting-Started)
   * [Showcase](https://github.com/rrath/Wire3D/wiki/Showcase)
